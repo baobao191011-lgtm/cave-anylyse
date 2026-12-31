@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cavefinder",
+  "version": "1.0.0",
+  "name": "CaveFinder",
+  "environment": "client",
+  "entrypoints": { "client": ["cavefinder.CaveFinder"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*" }
+}
